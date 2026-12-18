@@ -52,7 +52,6 @@ ApplicationMediatheque {
         System.out.println(" MEMBRES DU GROUPE :");
         System.out.println(" ----------------------------------------------------------------------");
         System.out.println("  Zaoui         | Nihal");
-        System.out.println("  Nechem        | Abderrahmane");
         System.out.println(" ----------------------------------------------------------------------");
         System.out.println();
         Saisie.attendreEntree(" Appuyez sur Entree pour lancer l'application...");
